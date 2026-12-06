@@ -1090,3 +1090,7 @@ textarea:focus {
     --w: 41.36%;
   }
 }
+
+@media (prefers-reduced-motion: reduce) { 
+  *, *::before, *::after { transition: none !important; } }
+
